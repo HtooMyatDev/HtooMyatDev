@@ -1,10 +1,10 @@
 ## Learning log
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev hero visual" />
+  <img src="https://www.gitskins.com/api/section/hero?username=htoomyatdev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev hero visual" />
 </p>
 
-**Htoo Myat Aung** · Backend or full-stack engineer
+**Htoo Myat Aung** · Frontend or full-stack engineer
 
 ## Currently learning
 
@@ -20,14 +20,9 @@
 
 ## Tools I’m practicing
 
-- **TypeScript** · 39%
-- **CSS** · 17%
-- **Blade** · 16%
-- **SCSS** · 10%
-- **PHP** · 8%
-- **JavaScript** · 7%
-- **HTML** · 2%
-- **Vue** · 1%
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=htoomyatdev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev stack visual" />
+</p>
 
 ## Projects in progress
 
@@ -92,17 +87,21 @@ A selected project from this GitHub profile.<br/>
 - **Active days:** 60 days
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=htoomyatdev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev stats visual" />
 </p>
 
 ## Learning streak
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=htoomyatdev&theme=neon" alt="htoomyatdev contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=htoomyatdev&theme=zen" alt="htoomyatdev contribution activity" />
 </p>
 
 ## Say hello
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev social visual" />
+  <img src="https://www.gitskins.com/api/section/social?username=htoomyatdev&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev social visual" />
 </p>
+
+<a href="https://github.com/htoomyatdev">GitHub</a>
+
+<p align="center"><sub>Htoo Myat Aung · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
