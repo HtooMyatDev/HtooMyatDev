@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev hero visual" />
 </p>
 
-**Htoo Myat Aung** · Frontend or full-stack engineer
+**Htoo Myat Aung** · Backend or full-stack engineer
 
 ## Currently learning
 
