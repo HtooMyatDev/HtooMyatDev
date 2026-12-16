@@ -109,4 +109,3 @@ A selected project from this GitHub profile.<br/>
 
 <a href="https://github.com/htoomyatdev">GitHub</a>
 
-<p align="center"><sub>Htoo Myat Aung · Learning profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
