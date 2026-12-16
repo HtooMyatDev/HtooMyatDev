@@ -1,9 +1,112 @@
-### 💫 About Me:
-🔭 I’m currently working on a DMWL project for non-profit org<br>👯 I’m looking to collaborate on any side project contributes to society<br>🤝 I’m looking for help with web developing in educational sectors<br>🌱 I’m currently learning MERN, Docker, Pi 5, and Networking<br>💬 Ask me about my hobbies<br>⚡ Fun fact : Low Alcohol Tolerance
+## Learning log
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev hero visual" />
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Htu\Nyk\Aung) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Htu\Nyk\Aung) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Htoo\Myat\Aung) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Itshtunyk) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:itshtunyk@gmail.com) 
+**Htoo Myat Aung** · Frontend or full-stack engineer
 
-# 💻 Tech Stack:
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=flat&logo=bitwarden&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=Twilio&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=flat&logo=riotgames&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=flat&logo=Raspberry-Pi)
+## Currently learning
+
+> Just a guy who's into tech &amp; photography. Currently building projects based Laravel &amp; Vue.js, as well as with MERN. Concentrating in SWE major at Mae Fah Luang.
+
+**Learning next**
+
+- TypeScript
+- CSS
+- Blade
+
+📍 Based in **Thailand** · 🏢 Working at **Doing More With Less** · 👥 **7** followers · **9** following
+
+## Tools I’m practicing
+
+- **TypeScript** · 39%
+- **CSS** · 17%
+- **Blade** · 16%
+- **SCSS** · 10%
+- **PHP** · 8%
+- **JavaScript** · 7%
+- **HTML** · 2%
+- **Vue** · 1%
+
+## Projects in progress
+
+<details>
+<summary><b>Pizza-Order-System</b> · CSS</summary>
+
+These code were written for educational purposes.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/HtooMyatDev/Pizza-Order-System)
+</details>
+
+<details>
+<summary><b>rented-car-rental</b> · CSS</summary>
+
+This source code was made for simple responsive website using html and css. <br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/HtooMyatDev/rented-car-rental)
+</details>
+
+<details>
+<summary><b>mern-thinkboard</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/HtooMyatDev/mern-thinkboard)
+</details>
+
+<details>
+<summary><b>psychology-survey-form</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
+
+[View repository](https://github.com/HtooMyatDev/psychology-survey-form)
+</details>
+
+<details>
+<summary><b>nextjs-dashboard</b> · TypeScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/HtooMyatDev/nextjs-dashboard)
+</details>
+
+<details>
+<summary><b>portfolio-developer</b> · TypeScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/HtooMyatDev/portfolio-developer)
+</details>
+
+## Progress so far
+
+- **Current streak:** 3 days
+- **Longest streak:** 5 days
+- **Active days:** 60 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=htoomyatdev&theme=neon" alt="htoomyatdev contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev social visual" />
+</p>
+
+<a href="https://github.com/htoomyatdev">GitHub</a>
+
+<p align="center"><sub>Htoo Myat Aung · Learning profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
