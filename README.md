@@ -106,6 +106,3 @@ A selected project from this GitHub profile.<br/>
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=htoomyatdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F143945756%3Fu%3D1181f58bdb747d0870d2a3426e5662a8190b6eaa%26v%3D4" alt="htoomyatdev social visual" />
 </p>
-
-<a href="https://github.com/htoomyatdev">GitHub</a>
-
